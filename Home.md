@@ -1,8 +1,10 @@
+
 The formula for the new f_con is:
 
-F_con = f0*(Mh)^A1*(Ms)^A2*(1+z)^A3  for z>1 
 
-F_con = f0*(Mh)^A1*(Ms)^A2*(1+z)^A3*(EXP[-(z-zt)^2/zs])  for z<=1
+![](http://mathurl.com/yadk4p3k.png)             for z>1 
+
+![](http://mathurl.com/ybehhaqw.png)             for z<=1
 
 
 Here I introduce two new parameters:
