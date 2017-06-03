@@ -5,7 +5,6 @@ F_con = f0*(Mh)^A1*(Ms)^A2*(1+z)^A3  for z>1
 F_con = f0*(Mh)^A1*(Ms)^A2*(1+z)^A3*(EXP[-(z-zt)^2/zs])  for z<=1
 
 
-
 Here I introduce two new parameters:
 
 Zt: Threshold z
@@ -148,7 +147,6 @@ Finally, my conclusions are:
 
 
 # A possible way to improve the performance if fitting simultaneously is to run a longer MCMC chain, then find the set of the parameters with the smallest chi-squared.
-
 
 
 
